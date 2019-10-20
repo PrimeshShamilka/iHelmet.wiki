@@ -6,7 +6,7 @@ In this project to detect carbon monoxide gas we used mq9 sensor and to detect g
 
 This sensor consists of two separate circuits, one circuit to heat up the heater and other circuit to get the reading of gas concentration.
 
-https://github.com/PrimeshShamilka/iHelmet/blob/wiki_files/WhatsApp%20Image%202019-10-20%20at%2010.25.25%20PM.jpeg
+![](https://github.com/PrimeshShamilka/iHelmet/blob/wiki_files/WhatsApp%20Image%202019-10-20%20at%2010.25.25%20PM.jpeg)
 
 The circuit show by the red color path is the circuit for heating of the coil and path shown by the blue color path is the circuit use to get the reading of the gas concentration.
 
