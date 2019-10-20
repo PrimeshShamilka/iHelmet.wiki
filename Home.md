@@ -13,3 +13,19 @@ Mining industry is on first position among all industries with regard to acciden
 During the economic year of 2014, in the salt range coal mine in Punjab, Pakistan, more than 35% of accidents occurred due to the accumulation of toxic gases. [2] Mine gases are highly concentrated and toxic. [4] As [5] elaborates a deadly respiratory disease named black lung disease has shown to be abundant among mine workers. Exposure to fine dust particles is believed as the major cause for the disease. These facts prove that continuously monitoring the air quality inside the mine is extremely important towards the safety of workers. 
 
 There have been many cases in the mining industry that miners get lost in different areas or levels due to mine collapse. It is necessary to have a monitoring system in order to locate these people and offer immediate help in emergency situations. [3]
+
+## Introduction to iHelmet
+
+iHelmet is an IoT device to monitor and forecast toxic air concentration inside a mine and a real time mine worker tracker.Our primary goal is to ensure respiratory healthiness of confined space workers and to establish airborne safety inside confined spaces. According to [6] to protect workers,employers are required by law to have a way to monitor the air before entry and during the entire time employees occupy the confined space.
+Through preliminary research we identified that dust particles in confined spaces are silent killers of underground workers. Small dust particles in the air penetrates into workers’ lungs slowly and result in long term critical respiratory conditions such as black lung disease. Apart from dust particles combustible gases and toxic gases inside confined spaces causes major problems. Our idea is to combinely monitor the effect ofdust particles, toxic gases and combustible gases and prediction of confined space air quality index. iHelmet will fill the gaps in currently available air quality monitoring devices.
+
+The proposed system has specifically designed for air quality monitoring and
+forecasting of underground confined spaces. The main frame comprises of data sensing,
+data transmission, data pre-processing, data processing, data storing, air quality
+monitoring and air quality forecasting. The overall architecture of iHelmet can be
+broken down into three distinct parts. They are as follows,
+
+* Sensor node
+* Base station data gathering and edge processing device
+* IoT cloud portal
+
