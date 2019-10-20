@@ -16,7 +16,10 @@ There have been many cases in the mining industry that miners get lost in differ
 
 ## Introduction to iHelmet
 
-iHelmet is an IoT device to monitor and forecast toxic air concentration inside a mine and a real time mine worker tracker.Our primary goal is to ensure respiratory healthiness of confined space workers and to establish airborne safety inside confined spaces. According to [6] to protect workers,employers are required by law to have a way to monitor the air before entry and during the entire time employees occupy the confined space.
+iHelmet is an IoT device to monitor and forecast toxic air concentration inside a mine and a real time mine worker tracker.
+
+Our primary goal is to ensure respiratory healthiness of confined space workers and to establish airborne safety inside confined spaces. According to [6] to protect workers,employers are required by law to have a way to monitor the air before entry and during the entire time employees occupy the confined space.
+
 Through preliminary research we identified that dust particles in confined spaces are silent killers of underground workers. Small dust particles in the air penetrates into workers’ lungs slowly and result in long term critical respiratory conditions such as black lung disease. Apart from dust particles combustible gases and toxic gases inside confined spaces causes major problems. Our idea is to combinely monitor the effect ofdust particles, toxic gases and combustible gases and prediction of confined space air quality index. iHelmet will fill the gaps in currently available air quality monitoring devices.
 
 The proposed system has specifically designed for air quality monitoring and
