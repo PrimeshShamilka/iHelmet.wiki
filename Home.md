@@ -33,5 +33,5 @@ broken down into three distinct parts. They are as follows,
 * IoT cloud portal
 
 ***
-Current progress of iHelmet can be found here --> https://trello.com/b/hy6skcDf/ihelmet
-
+Current progress of iHelmet ----> https://trello.com/b/hy6skcDf/ihelmet
+Source code ----> https://github.com/PrimeshShamilka/iHelmet
