@@ -1,1 +1,1 @@
-This page will be published soon.
+Page is under constructions.
