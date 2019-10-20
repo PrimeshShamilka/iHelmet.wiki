@@ -32,3 +32,6 @@ broken down into three distinct parts. They are as follows,
 * Base station data gathering and edge processing device
 * IoT cloud portal
 
+***
+### Current progress of iHelmet can be found here --> https://trello.com/b/hy6skcDf/ihelmet
+
