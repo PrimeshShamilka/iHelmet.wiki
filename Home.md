@@ -1,3 +1,4 @@
 # Welcome to the iHelmet wiki!
 
-![](https://www.google.com/search?q=air+quality+monitoring+helmet&sxsrf=ACYBGNQKa_yvY0krbqVCq7lOLupA0ERhdg:1571571530361&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjzn7mW4KrlAhUymeYKHY5bBqkQ_AUIEigB&biw=1366&bih=637#imgrc=JTAT-bIiQSTEzM:)
+![air quality monitoring helmet](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjmooWd4KrlAhX16nMBHY7tDbMQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.circonus.com%2F2018%2F07%2Fair-quality-sensors-and-iot-systems-monitoring%2F&psig=AOvVaw1R_gkzg_T3M5aztIjIPd3G&ust=1571657934517355)
+
